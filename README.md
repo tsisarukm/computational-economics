@@ -1,16 +1,10 @@
 # Computational Economics
 
-**HSE University coursework · Python modeling and simulation**
+Python simulations connecting economic models to numerical experiments.
 
-Two notebooks connect economic concepts to executable models and visual analysis.
+- [Consumer choice](consumer-choice.ipynb): budget constraints, Cobb–Douglas and Leontief preferences, piecewise prices and visualization.
+- [Market simulation](market-simulation.ipynb): buyer/seller objects, transactions and adaptive expectations.
 
-| Notebook | Topics |
-| --- | --- |
-| Budget constraints | Consumer preferences, Cobb–Douglas and Leontief forms, piecewise prices, allowances and visualization |
-| Supply and demand | Buyer/seller objects, transactions, market simulations and adaptive expectations |
+**Python · NumPy · Matplotlib · Jupyter**
 
-The notebooks illustrate object-oriented modeling, numerical experiments and the interpretation of simulated outcomes.
-
-**Tools:** Python · numerical computing · Matplotlib · Jupyter.
-
-Open either notebook in Jupyter and inspect its imports and interactive controls before execution. These materials combine course-provided scaffolding with completed exercises and extensions; they are not presented as an independently authored simulation framework.
+HSE coursework combining course templates with completed exercises and extensions. Run the notebooks in Jupyter; original prompts and credits are retained.
